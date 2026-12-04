@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "MIMIR Orchestrator verbinden",
-        "description": "Verbinde Home Assistant mit einem Mimir-Server (z. B. http://10.0.0.26:8000) oder lokalem Docker-Add-on (http://127.0.0.1:8000).",
+        "description": "Verbinde Home Assistant mit einem Mimir-Server (z. B. http://mimir.local:8000) oder lokalem Docker-Add-on (http://127.0.0.1:8000).",
         "data": {
           "server_url": "Mimir-Server URL",
           "api_token": "API-Token (optional)",

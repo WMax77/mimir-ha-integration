@@ -9,6 +9,6 @@ CONF_TODO_ENTITY = "todo_entity"
 CONF_CALENDAR_ENTITY = "calendar_entity"
 CONF_SYNC_AREAS = "sync_areas"
 
-DEFAULT_SERVER_URL = "http://10.0.0.26:8000"
+DEFAULT_SERVER_URL = "http://mimir.local:8000"
 DEFAULT_ROLE = "ADMIN"
 PLATFORMS = ["sensor", "button", "conversation"]
