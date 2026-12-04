@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MIMIR Orchestrator verbinden",
+        "description": "Verbinde Home Assistant mit einem Mimir-Server (z. B. http://10.0.0.26:8000) oder lokalem Docker-Add-on (http://127.0.0.1:8000).",
+        "data": {
+          "server_url": "Mimir-Server URL",
+          "api_token": "API-Token (optional)",
+          "role": "Zugriffsrolle",
+          "pv_entities": "PV-Leistungssensoren (W / kW)",
+          "grid_entity": "Netzleistungssensor (W / kW)",
+          "battery_entities": "Speicher-SOC-Sensoren (%)",
+          "todo_entity": "Einkaufs- / Aufgabenliste (To-do)",
+          "calendar_entity": "Haushaltskalender",
+          "sync_areas": "Raumzuordnung an Mimir übertragen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Mimir-Server fehlgeschlagen. Bitte URL und Port prüfen."
+    },
+    "abort": {
+      "already_configured": "Dieser Mimir-Server ist bereits konfiguriert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MIMIR Entitäten & Server anpassen",
+        "data": {
+          "server_url": "Mimir-Server URL",
+          "api_token": "API-Token (optional)",
+          "role": "Zugriffsrolle",
+          "pv_entities": "PV-Leistungssensoren (W / kW)",
+          "grid_entity": "Netzleistungssensor (W / kW)",
+          "battery_entities": "Speicher-SOC-Sensoren (%)",
+          "todo_entity": "Einkaufs- / Aufgabenliste (To-do)",
+          "calendar_entity": "Haushaltskalender",
+          "sync_areas": "Raumzuordnung an Mimir übertragen"
+        }
+      }
+    }
+  }
+}
