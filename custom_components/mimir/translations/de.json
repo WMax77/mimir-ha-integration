@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "MIMIR Orchestrator verbinden",
-        "description": "Verbinde Home Assistant mit einem Mimir-Server (z. B. http://mimir.local:8000) oder lokalem Docker-Add-on (http://127.0.0.1:8000).",
+        "description": "Verbindet Home Assistant lokal (100 % ohne Cloud) mit deinem MIMIR Orchestrator. Aktiviert den nativen Assist-Sprachassistenten, den lokalen M2M-Telemetrie-Tunnel sowie Energie- und Terminoptimierung für deine zugeordneten PV-, Speicher-, Netz- und Kalender-Entitäten.",
         "data": {
           "server_url": "Mimir-Server URL",
           "api_token": "API-Token (optional)",

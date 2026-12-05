@@ -1,12 +1,16 @@
 {
   "domain": "mimir",
   "name": "MIMIR Orchestrator",
-  "codeowners": ["@WMax77"],
+  "codeowners": [
+    "@WMax77"
+  ],
   "config_flow": true,
-  "dependencies": ["conversation"],
+  "dependencies": [
+    "conversation"
+  ],
   "documentation": "https://github.com/WMax77/mimir-ha-integration",
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/WMax77/mimir-ha-integration/issues",
   "requirements": [],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }
